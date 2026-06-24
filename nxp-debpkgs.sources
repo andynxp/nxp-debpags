@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://andynxp.github.io/nxp-debpkgs
+Suites: stable
+Components: main
+Signed-By: /usr/share/keyrings/nxp-debpkgs.gpg

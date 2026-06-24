@@ -1,0 +1,5 @@
+Component: main
+Origin: NXP
+Label: NXP Debian Packages
+Architecture: arm64
+Description: NXP Official Debian Package Repository

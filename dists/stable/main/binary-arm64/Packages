@@ -1,0 +1,89 @@
+Package: imx-gst1.0-plugin
+Version: 4.10.2
+Architecture: arm64
+Installed-Size: 660
+Maintainer: NXP <lauren.post@nxp.com>
+Depends: libc6, libgstreamer1.0-0, gstreamer1.0-plugins-good-id3demux, imx-codec-aac, imx-codec-mp3, imx-codec-oggvorbis, imx-parser, libgstfsl-1.0-0, libfslvpuwrap3
+Provides: gst1.0-fsl-plugin
+Replaces: gst1.0-fsl-plugin
+Conflicts: gst1.0-fsl-plugin
+Priority: optional
+Section: libs
+Filename: pool/main/i/imx-gst1.0-plugin/imx-gst1.0-plugin_4.10.2_arm64.deb
+Size: 142784
+SHA256: 6c8d3edec3186e82a2466c50ca794b9c5c70148279d2508679cfab6b432a9366
+SHA1: 1b21532679570f7405629a26b2994a18081a8a99
+MD5sum: f38a0c24d403a80f187350c8a5c5e72f
+Description: GStreamer freescale plugins (imx8mp)
+ NXP/Freescale GStreamer 1.0 multimedia plugins for i.MX platforms.
+ Built for: imx8mp / lsdk2606
+
+Package: imx-gst1.0-plugin-dev
+Version: 4.10.2
+Architecture: arm64
+Installed-Size: 36
+Maintainer: NXP <lauren.post@nxp.com>
+Depends: imx-gst1.0-plugin (= 4.10.2)
+Priority: optional
+Section: libdevel
+Filename: pool/main/i/imx-gst1.0-plugin-dev/imx-gst1.0-plugin-dev_4.10.2_arm64.deb
+Size: 4888
+SHA256: 397adf03d43ceb210658007927e8750e52ef71ed03be93f1fec6b9a720afae29
+SHA1: 8cb1507b5e50cf68cd63d0c148d4b246ed510e86
+MD5sum: f7bb08c39950728d304b5f85e432ab30
+Description: imx-gst1.0-plugin development files
+ Development headers, pkg-config files and unversioned .so links for
+ imx-gst1.0-plugin.
+ Built for: imx8mp / lsdk2606
+
+Package: imx-gst1.0-plugin-gplay
+Version: 4.10.2
+Architecture: arm64
+Installed-Size: 80
+Maintainer: NXP <lauren.post@nxp.com>
+Depends: libc6, libgstreamer1.0-0, libglib2.0-0t64
+Priority: optional
+Section: utils
+Filename: pool/main/i/imx-gst1.0-plugin-gplay/imx-gst1.0-plugin-gplay_4.10.2_arm64.deb
+Size: 16144
+SHA256: 53dc583a73ebecaae6ef80488e779e8e9631313be129c96b6eec336a02db58ef
+SHA1: b2dd93997dd9be12093d9915f66cd07916fe19d1
+MD5sum: af9c36a3c5baaec35c45bced282dbfd0
+Description: GStreamer freescale gplay media player
+ gplay-1.0 command-line media player using NXP GStreamer plugins.
+ Built for: imx8mp / lsdk2606
+
+Package: imx-gst1.0-plugin-grecorder
+Version: 4.10.2
+Architecture: arm64
+Installed-Size: 108
+Maintainer: NXP <lauren.post@nxp.com>
+Depends: libc6, libglib2.0-0t64, python3
+Priority: optional
+Section: utils
+Filename: pool/main/i/imx-gst1.0-plugin-grecorder/imx-gst1.0-plugin-grecorder_4.10.2_arm64.deb
+Size: 12808
+SHA256: 4534b6f12444349928ec226b633fa2a7932ce9f39775c704e539dedeade5d7af
+SHA1: 564dcc1ad9509867a187dc82e828f3c4de127ae2
+MD5sum: f7ed364267a5af2fb2092dbe344f2116
+Description: GStreamer freescale grecorder media recorder
+ grecorder-1.0 command-line media recorder using NXP GStreamer plugins.
+ Also includes pipewire_recorder helper script.
+ Built for: imx8mp / lsdk2606
+
+Package: imx-gst1.0-plugin-src
+Version: 4.10.2
+Architecture: arm64
+Installed-Size: 3672
+Maintainer: NXP <lauren.post@nxp.com>
+Priority: optional
+Section: devel
+Filename: pool/main/i/imx-gst1.0-plugin-src/imx-gst1.0-plugin-src_4.10.2_arm64.deb
+Size: 455840
+SHA256: 54bf8bc457915482d298f5f2615145ade7ba502cc734d7a59276555debcea43c
+SHA1: 0a3b0f6def33285ab0b1283541376a9fa675cbd4
+MD5sum: 59f0c6b47cf8b89fa860367465fc29d2
+Description: imx-gst1.0-plugin source files
+ Source files for imx-gst1.0-plugin (debug package).
+ Built for: imx8mp / lsdk2606
+

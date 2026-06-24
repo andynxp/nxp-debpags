@@ -1,0 +1,5 @@
+Component: main
+Origin: NXP
+Label: NXP Debian Packages
+Architecture: armhf
+Description: NXP Official Debian Package Repository
