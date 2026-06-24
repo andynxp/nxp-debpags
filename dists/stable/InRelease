@@ -4,53 +4,35 @@ Hash: SHA512
 Origin: NXP
 Label: NXP Debian Packages
 Codename: stable
-Date: Wed, 24 Jun 2026 01:59:04 UTC
-Architectures: amd64 arm64 armhf
+Date: Wed, 24 Jun 2026 05:49:17 UTC
+Architectures: arm64
 Components: main
 Description: NXP Official Debian Package Repository
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
- 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
- 7b64befc8132133e19503e70125a367c 127 main/binary-amd64/Release
  67fa43932265ca979a933cf7c41c486f 3274 main/binary-arm64/Packages
  c5d58e9e437598b7cf3f0bcd7f7b20ee 1194 main/binary-arm64/Packages.gz
  606cce0bb0b593a50db117bea465932b 127 main/binary-arm64/Release
- d41d8cd98f00b204e9800998ecf8427e 0 main/binary-armhf/Packages
- 7029066c27ac6f5ef18d660d5741979a 20 main/binary-armhf/Packages.gz
- efe09bac6283358a0995f916a6340d25 127 main/binary-armhf/Release
 SHA1:
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
- 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
- 9a5f6a603de8a3da5223de936c9ab8c5c07f0c55 127 main/binary-amd64/Release
  9250f1dd9e9c61c07405f4f5ace5899089354db4 3274 main/binary-arm64/Packages
  f3deb7457c91785848bcd1b9faf4256888816718 1194 main/binary-arm64/Packages.gz
  7437bf877dc95a02d3d12de1d0e3e54331a8e490 127 main/binary-arm64/Release
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-armhf/Packages
- 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-armhf/Packages.gz
- 8030c8c9076e578cdce600ff12dac2885bd055fc 127 main/binary-armhf/Release
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
- 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
- 1617d1dcbaf0136f77c26d327ae58667118274c54b6453e9d8bbff40259aa03b 127 main/binary-amd64/Release
  c794c30af0e138d0b70c6c510a3f5baa33e0dc871e883d502d3a82e6051f6e4d 3274 main/binary-arm64/Packages
  3ceed3029b8a3a89db01ad679bdd7ec399fa1255a96f92d30f1af4e590443732 1194 main/binary-arm64/Packages.gz
  9b626706799fcd7defe12aa4e65ae0a4e6a1d580a099cb1569aa5c85b448fffd 127 main/binary-arm64/Release
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-armhf/Packages
- 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-armhf/Packages.gz
- 2fc86c95f6b789ba5396ad26911569497b8c68aa4fdf9548e5e0588143ef85e4 127 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE+xuqCwOEJIStPZwSikqCVTnyRSAFAmo7OegACgkQikqCVTny
-RSAbeA//aPrtZXdvC5q+BqXbyksYUXrcpCgcYE/7xSEROq2EE5rRMKjY4zT/VLr0
-dt2SU4TVoAyV/Xq8rcDV+vfHAos/1f7OmW7dTTNT3KA9fE2PpY8rNDrF05RmLevx
-zJkLCJdMuTYBbiWh6NmB6b+H6ocxavcGpDWJA0kxl7qxCd/kld48uaCNiS6nvDi1
-uleGlLf2R+jwCiv+KtHX9YPWygg5zWr0McwZ8pIFgs3LckRUzX697cbzdzvX8zJg
-lFm7BzMM4k6rnFUWS9ZK2wmRYftb9SoZndsaFP4uHDr9Q34FBtDT3ZoszU2rLryl
-lDuJZJWLkAPdI9JSlYgkU7fxFqrjF2N7/MRyIp7MeTka46NLEjwPLNTqvyyScgoM
-m+do3krp5dne135VdUk/z+Ib2KinSqfK3hXz91Uz8fnDbKk4H0VNzkMI9AVkc1O1
-40rGNTHU4UZo3MoV0E1Abs2MM6V/qAHe1EPiVTFiVlOvVHOngJozIonEuTMEjE5g
-O1JGfNM2joF+uzPoZ+nb4uib6K5mf6/Zrve6EYSEuiUj3wYRp7b4p70bsbo5t0w1
-1fxwSB0u2OfM15BTeDryCBaD+S+4AOvKAqNJRfIBfITiRaelr09xG9QLW9OXS+xM
-C/m8VnzkJ9klSkJfrb5AX2bj4paepKImBGMOs144AX+1GW25FFI=
-=dRoS
+iQIzBAEBCgAdFiEE+xuqCwOEJIStPZwSikqCVTnyRSAFAmo7b+wACgkQikqCVTny
+RSBj2RAAlihSpPaHnJ3fl0VtevQmPnXPh+4DebYVwYA0ZLr0U4Z/Wl9j9ajRZZPT
+8TcNnDBQWJYTvr+qTTCwQM8SecupOvpi6BhEP21/SfSX3HwqDrAhgUsvVJrn9kE9
+ISnLec6AMOs9Fb9CNQKg4NmocPsKqPtVpYgU6WM5293yQe3nh8XHDx884WGciUKT
+JXWkDKpC3Pi33lHN921vF76iHHfskYn/xMIej3/aennfDzuoaHwX7ipgeos0zHo8
+1hABPw5hnBaj6zPzTRJe0Jgu4VojFJJZnuDlvvhCRz08fUenfUFVgDCD3DsmayZ9
+Q3g1g4lpRzNq7eC2SDwv8hFvS4ZsfOgcJnJXWImsZKG5ANhrJuvXPWMD3fiYXaW6
+DojmD8kVdE0PgfJXGhpdq3CNH5oeNZu3fgJ8tJN5kvg9sa2+NEqNMY6rqX9yY2Kh
+JWVQO+7Fpmh17o/8PVlOK0S44PE1RM8nNEwhkn2huTMkTvlsg46+pcqMmli+tBJU
+vDUD3kQJQK/8rcezPxDJRhOHwSa47IU8MhFPzlSYnwIH6m1m/bZ/a5Hz6dkomdsL
+z6xqI2eLKn88ZSmpo2r7sF2h6EvK5ub13ADw/CGGkUI8fu2vuQzw9ov4rZ8kf2vB
++PNQT2BBH8UOzvCiV04+b4oP5OwdiT0e8OAqHP4U3l1iG+nxe54=
+=SOeA
 -----END PGP SIGNATURE-----
